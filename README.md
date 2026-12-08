@@ -123,11 +123,13 @@ xtitle("8-Point DIT-FFT Butterfly Diagram");
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3bcf7d84-0dea-43e8-b496-7a18343ba808" />
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/adc26131-6aec-4029-ac35-30d48586d592" />
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/94cfe006-de43-4b77-9a81-94726110e306" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/b06e43d1-211f-434f-a366-68f53f997c1f" />
 
 
 
 ### SAMPLE OUTPUT:
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/fbfe23ec-1e11-44f9-ae4b-2a415a78c3d2" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/79c39dc1-7927-4534-9ab5-9acfe61d9188" />
+
 
 
 
